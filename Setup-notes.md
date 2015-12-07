@@ -13,3 +13,7 @@ I installed pip with the Command Prompt `> python -m pip install -U pip setuptoo
 ## CMake installation
 
 Used the [installer](https://cmake.org/download/) and added CMake folder to system `PATH`
+
+## VTK
+
+Installed from source v6.3 using CMake and the Visual Studio 14 2015 generator. 
