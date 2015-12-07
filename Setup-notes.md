@@ -8,6 +8,8 @@ First installed python 2.7 using the [installer from the python site.](https://w
 
 I installed pip with the Command Prompt `> python -m pip install -U pip setuptools`
 
+`pip install virtualenv`
+
 ## CMake installation
 
 Used the [installer](https://cmake.org/download/) and added CMake folder to system `PATH`
