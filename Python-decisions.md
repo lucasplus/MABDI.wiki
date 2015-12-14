@@ -4,6 +4,9 @@ I installed Python 2.7 using [Anaconda.](https://www.continuum.io/downloads) Thi
  
 I am using Python 2.7 because VTK [is regularly tested](http://www.vtk.org/Wiki/VTK/Python_Wrapping_FAQ#Python_Versions) with 2.7. 
 
+Packages
+* `conda install vtk` (this was the primary reason to use Anaconda. Installing vtk was a breeze.)
+
 ## IDE
 
 Going with Visual Studio because it is free, works with Github, and has a very mature looking set of [Python Tools.](https://www.visualstudio.com/en-us/features/python-vs.aspx)
