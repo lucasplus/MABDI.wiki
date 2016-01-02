@@ -27,4 +27,5 @@ Namespaces are a collection of names.
 * `__init__()` - the constructor of the class. Usually used to initialize variables
 * Attributes of an instance (members) can be created on the fly and not affect the other instances.
 
+### Inheritance [info](http://www.programiz.com/python-programming/inheritance)
 
