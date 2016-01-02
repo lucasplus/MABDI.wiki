@@ -9,14 +9,22 @@
 
 ## Concepts
 
-### Decorators
+### Decorators [info](http://www.programiz.com/python-programming/decorator)
 
-A method to add functionality to existing code. [info](http://www.programiz.com/python-programming/decorator)
+A method to add functionality to existing code. 
 
-### Property
+### Property [info](http://www.programiz.com/python-programming/property)
 
-Can be used to define custom setters, getters, del, and docstring for any object. Usually a member of a class. [info](http://www.programiz.com/python-programming/property)
+Can be used to define custom setters, getters, del, and docstring for any object. Usually a member of a class. 
 
-### Namespaces and scope
+### Namespaces and scope [info](http://www.programiz.com/python-programming/namespace)
 
-Namespaces are a collection of names. [info](http://www.programiz.com/python-programming/namespace)
+Namespaces are a collection of names. 
+
+### Class [info](http://www.programiz.com/python-programming/class)
+
+* Class functions that begin with double underscore (__) are called special functions as they have special meaning
+* `__init__()` - the constructor of the class. Usually used to initialize variables
+* Attributes of an instance (members) can be created on the fly and not affect the other instances.
+
+
