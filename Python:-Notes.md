@@ -30,7 +30,7 @@ Namespaces are a collection of names.
 
 ### Inheritance [info](http://www.programiz.com/python-programming/inheritance)
 
-### Packages
+### Packages [info](http://docs.python-guide.org/en/latest/writing/structure/#packages)
 
 * Best practices concerning `__init__.py` [info](https://www.reddit.com/r/Python/comments/1bbbwk/whats_your_opinion_on_what_to_include_in_init_py/)
 * [Step through of using python packaging](http://foobar.lu/wp/2012/05/13/a-comprehensive-step-through-python-packaging-a-k-a-setup-scripts/)
