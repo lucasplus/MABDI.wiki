@@ -29,3 +29,7 @@ Namespaces are a collection of names.
 
 ### Inheritance [info](http://www.programiz.com/python-programming/inheritance)
 
+### Packages
+
+* Best practices concerning `__init__.py` [info](https://www.reddit.com/r/Python/comments/1bbbwk/whats_your_opinion_on_what_to_include_in_init_py/)
+
