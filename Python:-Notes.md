@@ -39,3 +39,5 @@ Namespaces are a collection of names.
 
 * [Structuring your Project](http://docs.python-guide.org/en/latest/writing/structure/)
 
+## Make use
+* Animate in an iPython notebook. Best way to show movement through time in the scenario. [link](https://jakevdp.github.io/blog/2013/05/28/a-simple-animation-the-magic-triangle/)
