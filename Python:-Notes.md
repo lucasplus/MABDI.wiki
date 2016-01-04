@@ -6,6 +6,7 @@
 ## Resources
 
 * [Programiz](http://www.programiz.com/python-programming) - has great tutorials and examples of key concepts. 
+* [Hitchhiker's Guide to Python] - A community created documentation to python
 
 ## Concepts
 
@@ -32,4 +33,9 @@ Namespaces are a collection of names.
 ### Packages
 
 * Best practices concerning `__init__.py` [info](https://www.reddit.com/r/Python/comments/1bbbwk/whats_your_opinion_on_what_to_include_in_init_py/)
+* [Step through of using python packaging](http://foobar.lu/wp/2012/05/13/a-comprehensive-step-through-python-packaging-a-k-a-setup-scripts/)
+
+## Discussions 
+
+* [Structuring your Project](http://docs.python-guide.org/en/latest/writing/structure/)
 
