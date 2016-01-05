@@ -6,7 +6,7 @@
 ## Resources
 
 * [Programiz](http://www.programiz.com/python-programming) - has great tutorials and examples of key concepts. 
-* [Hitchhiker's Guide to Python] - A community created documentation to python
+* [Hitchhiker's Guide to Python](http://docs.python-guide.org/en/latest/) - A community created documentation to python
 
 ## Concepts
 
