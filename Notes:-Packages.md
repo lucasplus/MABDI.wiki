@@ -2,6 +2,10 @@
 
 * Animate in an iPython notebook. One way to show movement through time in the scenario. I don't like that it uses a not well known package. [link](https://jakevdp.github.io/blog/2013/05/28/a-simple-animation-the-magic-triangle/)
 
+## VTK
+
+* [(Github) VTK/Wrapping/Python](https://github.com/Kitware/VTK/tree/master/Wrapping/Python)
+
 ## iPython / Jupyter
 
 * Way to embed video into notebook. [link](http://stackoverflow.com/questions/18019477/how-can-i-play-a-local-video-in-my-ipython-notebook)
