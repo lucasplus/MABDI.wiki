@@ -5,6 +5,10 @@
 ## VTK
 
 * [(Github) VTK/Wrapping/Python](https://github.com/Kitware/VTK/tree/master/Wrapping/Python) - [VTK/Wrapping/Python/util](https://github.com/Kitware/VTK/tree/master/Wrapping/Python/vtk/util) has [numpy_support.py](https://github.com/Kitware/VTK/blob/master/Wrapping/Python/vtk/util/numpy_support.py) also [unit tests](https://github.com/Kitware/VTK/blob/master/Common/Core/Testing/Python/TestNumpySupport.py)
+* Classes
+  * [vtkRenderer](http://www.vtk.org/doc/nightly/html/classvtkRenderer.html)
+  * [vtkRenderWindow](http://www.vtk.org/doc/nightly/html/classvtkRenderWindow.html)
+  * [vtkCamera](http://www.vtk.org/doc/nightly/html/classvtkCamera.html)
 
 ## iPython / Jupyter
 
