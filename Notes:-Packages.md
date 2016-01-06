@@ -4,7 +4,7 @@
 
 ## VTK
 
-* [(Github) VTK/Wrapping/Python](https://github.com/Kitware/VTK/tree/master/Wrapping/Python)
+* [(Github) VTK/Wrapping/Python](https://github.com/Kitware/VTK/tree/master/Wrapping/Python) - [VTK/Wrapping/Python/util](https://github.com/Kitware/VTK/tree/master/Wrapping/Python/vtk/util) has [numpy_support.py](https://github.com/Kitware/VTK/blob/master/Wrapping/Python/vtk/util/numpy_support.py) also [unit tests](https://github.com/Kitware/VTK/blob/master/Common/Core/Testing/Python/TestNumpySupport.py)
 
 ## iPython / Jupyter
 
