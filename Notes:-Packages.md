@@ -1,0 +1,2 @@
+## Raw ideas
+* Animate in an iPython notebook. One way to show movement through time in the scenario. I don't like that it uses a not well known package. [link](https://jakevdp.github.io/blog/2013/05/28/a-simple-animation-the-magic-triangle/)
