@@ -14,3 +14,11 @@
 ## OpenCV 
 
 * Create a video from images [link](http://stackoverflow.com/questions/14440400/creating-a-video-using-opencv-2-4-0-in-python)
+
+## Numpy
+
+* [routines](https://docs.scipy.org/doc/numpy/reference/routines.html)
+
+## Matplotlib
+
+* [3d surface example](http://matplotlib.org/1.4.1/examples/mplot3d/trisurf3d_demo.html)
