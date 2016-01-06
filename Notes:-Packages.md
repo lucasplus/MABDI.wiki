@@ -1,2 +1,12 @@
 ## Raw ideas
+
 * Animate in an iPython notebook. One way to show movement through time in the scenario. I don't like that it uses a not well known package. [link](https://jakevdp.github.io/blog/2013/05/28/a-simple-animation-the-magic-triangle/)
+
+## iPython / Jupyter
+
+* Way to embed video into notebook. [link](http://stackoverflow.com/questions/18019477/how-can-i-play-a-local-video-in-my-ipython-notebook)
+* Use html magic keyword [link](http://ipython.readthedocs.org/en/stable/interactive/magics.html?highlight=magics)
+
+## OpenCV 
+
+* Create a video from images [link](http://stackoverflow.com/questions/14440400/creating-a-video-using-opencv-2-4-0-in-python)
