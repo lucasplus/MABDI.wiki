@@ -5,7 +5,7 @@
 ## iPython / Jupyter
 
 * Way to embed video into notebook. [link](http://stackoverflow.com/questions/18019477/how-can-i-play-a-local-video-in-my-ipython-notebook)
-* Use html magic keyword [link](http://ipython.readthedocs.org/en/stable/interactive/magics.html?highlight=magics)
+* Use html magic keyword [link](http://ipython.readthedocs.org/en/stable/interactive/magics.html?highlight=magics) [more conscise list](http://jupyter.cs.brynmawr.edu/hub/dblank/public/Jupyter%20Magics.ipynb)
 
 ## OpenCV 
 
