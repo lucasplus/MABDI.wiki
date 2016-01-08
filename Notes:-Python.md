@@ -39,5 +39,6 @@ Namespaces are a collection of names.
 ## Discussions 
 
 * [Structuring your Project](http://docs.python-guide.org/en/latest/writing/structure/)
+* [Single quotes vs. Double quotes](http://stackoverflow.com/questions/56011/single-quotes-vs-double-quotes-in-python)
 
 
