@@ -11,6 +11,9 @@
   * [vtkRenderWindow](http://www.vtk.org/doc/nightly/html/classvtkRenderWindow.html)
   * [vtkCamera](http://www.vtk.org/doc/nightly/html/classvtkCamera.html)
 
+* Python example of reconstructing a surface. [link](https://github.com/Kitware/VTK/blob/master/Examples/Modelling/Python/reconstructSurface.py)
+* Python example of ICP. [link](http://www.vtk.org/Wiki/VTK/Examples/Python/IterativeClosestPoints)
+
 ## iPython / Jupyter
 
 * Way to embed video into notebook. [link](http://stackoverflow.com/questions/18019477/how-can-i-play-a-local-video-in-my-ipython-notebook)
