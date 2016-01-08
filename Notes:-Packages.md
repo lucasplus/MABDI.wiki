@@ -26,6 +26,7 @@
 ## Numpy
 
 * [routines](https://docs.scipy.org/doc/numpy/reference/routines.html)
+* [quick start tutorial](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html)
 
 ## Matplotlib
 
