@@ -7,6 +7,7 @@
 
 * [Programiz](http://www.programiz.com/python-programming) - has great tutorials and examples of key concepts. 
 * [Hitchhiker's Guide to Python](http://docs.python-guide.org/en/latest/) - A community created documentation to python
+* [The Little Book of Python Anti-Patterns](http://docs.quantifiedcode.com/python-code-patterns/)
 
 ## Concepts
 
