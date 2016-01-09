@@ -31,3 +31,7 @@
 ## Matplotlib
 
 * [3d surface example](http://matplotlib.org/1.4.1/examples/mplot3d/trisurf3d_demo.html)
+
+## Code is beautiful
+
+* [Visualize the complexity of my code](http://quantifiedcode.github.io/code-is-beautiful/) - this would be really neat to do for mabdi at the end.
