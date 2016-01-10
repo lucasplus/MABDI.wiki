@@ -45,3 +45,6 @@ Namespaces are a collection of names.
 * [Single quotes vs. Double quotes](http://stackoverflow.com/questions/56011/single-quotes-vs-double-quotes-in-python)
 * [List Comprehensions](https://docs.python.org/2/tutorial/datastructures.html#list-comprehensions) - List comprehensions are more pythonic than maps and filters. 
 
+## Misc.
+
+* [pretty print](http://stackoverflow.com/questions/633127/viewing-all-defined-variables)
