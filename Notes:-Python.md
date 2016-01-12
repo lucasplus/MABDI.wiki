@@ -51,3 +51,4 @@ Namespaces are a collection of names.
 ## Misc.
 
 * [pretty print](http://stackoverflow.com/questions/633127/viewing-all-defined-variables)
+* [confused between __str__ and __repr__](http://stackoverflow.com/questions/12448175/confused-about-str-in-python)
