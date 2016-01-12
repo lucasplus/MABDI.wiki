@@ -2,6 +2,12 @@
 
 * Animate in an iPython notebook. One way to show movement through time in the scenario. I don't like that it uses a not well known package. [link](https://jakevdp.github.io/blog/2013/05/28/a-simple-animation-the-magic-triangle/)
 
+## Anaconda, Conda, pip, and virtualenv
+
+While these things are not actually packages, they manage packages so I am putting notes about them here. For my development I am using anaconda. 
+
+* [conda and pip translator](http://conda.pydata.org/docs/_downloads/conda-pip-virtualenv-translator.html)
+
 ## VTK
 
 * [(Github) VTK/Wrapping/Python](https://github.com/Kitware/VTK/tree/master/Wrapping/Python) 
