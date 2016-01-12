@@ -13,6 +13,7 @@
 
 * Python example of reconstructing a surface. [link](https://github.com/Kitware/VTK/blob/master/Examples/Modelling/Python/reconstructSurface.py)
 * Python example of ICP. [link](http://www.vtk.org/Wiki/VTK/Examples/Python/IterativeClosestPoints)
+* [vtkImageData to Numpy](http://stackoverflow.com/questions/12754971/how-to-convert-a-3d-vtkdataset-into-a-numpy-array)
 
 ## iPython / Jupyter
 
