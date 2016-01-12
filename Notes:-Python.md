@@ -37,7 +37,10 @@ Namespaces are a collection of names.
 * [Step through of using python packaging](http://foobar.lu/wp/2012/05/13/a-comprehensive-step-through-python-packaging-a-k-a-setup-scripts/)
 * [Presentation all about import](http://www.dabeaz.com/modulepackage/ModulePackage.pdf) - Does not look into packaging which is kinda nice. [referenced video](http://www.pyvideo.org/video/1707/how-import-works)
 
-### Iterables and Yield [stackoverflow explanation](http://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do-in-python)
+### Iterating
+
+* Iterables and Yield [stackoverflow explanation](http://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do-in-python)
+* [How to use Python's enumerate and zip to iterate over two lists and their indices.](http://www.saltycrane.com/blog/2008/04/how-to-use-pythons-enumerate-and-zip-to/)
 
 ## Discussions 
 
