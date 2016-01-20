@@ -36,6 +36,8 @@ Namespaces are a collection of names.
 * Best practices concerning `__init__.py` [info](https://www.reddit.com/r/Python/comments/1bbbwk/whats_your_opinion_on_what_to_include_in_init_py/)
 * [Step through of using python packaging](http://foobar.lu/wp/2012/05/13/a-comprehensive-step-through-python-packaging-a-k-a-setup-scripts/)
 * [Presentation all about import](http://www.dabeaz.com/modulepackage/ModulePackage.pdf) - Does not look into packaging which is kinda nice. [referenced video](http://www.pyvideo.org/video/1707/how-import-works)
+* [Structure - Learn Python the Hard Way](http://learnpythonthehardway.org/book/ex46.html#video) - pip and nose
+* [Structure - Writing idiomatic python](http://www.jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/)
 
 ### Iterating
 
