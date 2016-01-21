@@ -37,7 +37,9 @@ Namespaces are a collection of names.
 * [Step through of using python packaging](http://foobar.lu/wp/2012/05/13/a-comprehensive-step-through-python-packaging-a-k-a-setup-scripts/)
 * [Presentation all about import](http://www.dabeaz.com/modulepackage/ModulePackage.pdf) - Does not look into packaging which is kinda nice. [referenced video](http://www.pyvideo.org/video/1707/how-import-works)
 * [Structure - Learn Python the Hard Way](http://learnpythonthehardway.org/book/ex46.html#video) - pip and nose
-* [Structure - Writing idiomatic python](http://www.jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/)
+* [Structure - Writing idiomatic python (star)](http://www.jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/)
+* `python setup.py develop` install your package locally. You can also do it with pip
+## Misc.
 
 ### Iterating
 
@@ -50,7 +52,6 @@ Namespaces are a collection of names.
 * [Single quotes vs. Double quotes](http://stackoverflow.com/questions/56011/single-quotes-vs-double-quotes-in-python)
 * [List Comprehensions](https://docs.python.org/2/tutorial/datastructures.html#list-comprehensions) - List comprehensions are more pythonic than maps and filters. 
 
-## Misc.
 
 * [pretty print](http://stackoverflow.com/questions/633127/viewing-all-defined-variables)
 * [confused between __str__ and __repr__](http://stackoverflow.com/questions/12448175/confused-about-str-in-python)
