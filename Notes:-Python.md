@@ -33,12 +33,20 @@
 
 ### Packages [info](http://docs.python-guide.org/en/latest/writing/structure/#packages)
 
-* Best practices concerning `__init__.py` [info](https://www.reddit.com/r/Python/comments/1bbbwk/whats_your_opinion_on_what_to_include_in_init_py/)
-* [Step through of using python packaging](http://foobar.lu/wp/2012/05/13/a-comprehensive-step-through-python-packaging-a-k-a-setup-scripts/)
-* [Presentation all about import](http://www.dabeaz.com/modulepackage/ModulePackage.pdf) - Does not look into packaging which is kinda nice. [referenced video](http://www.pyvideo.org/video/1707/how-import-works)
-* [Structure - Learn Python the Hard Way](http://learnpythonthehardway.org/book/ex46.html#video) - pip and nose
-* [Structure - Writing idiomatic python (star)](http://www.jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/)
-* `python setup.py develop` install your package locally. You can also do it with pip
+* Creating a package
+  * Best practices concerning `__init__.py` [info](https://www.reddit.com/r/Python/comments/1bbbwk/whats_your_opinion_on_what_to_include_in_init_py/)
+  * [Presentation all about import](http://www.dabeaz.com/modulepackage/ModulePackage.pdf) - Does not look into packaging which is kinda nice. [referenced video](http://www.pyvideo.org/video/1707/how-import-works)
+* Structuring a package
+  * [Structure - Learn Python the Hard Way](http://learnpythonthehardway.org/book/ex46.html#video) - pip and nose
+  * [Structure - Writing idiomatic python (star)](http://www.jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/)
+    * [Cookiecutter](https://github.com/audreyr/cookiecutter#python)
+      * [blog of step by step](http://www.pydanny.com/cookie-project-templates-made-easy.html)
+* Publishing a package
+  * [Step through of using python packaging](http://foobar.lu/wp/2012/05/13/a-comprehensive-step-through-python-packaging-a-k-a-setup-scripts/)
+  
+* Publishing in develop mode
+  * [from python-packaging docs](https://python-packaging-user-guide.readthedocs.org/en/latest/distributing/#working-in-development-mode)
+  * `python setup.py develop` install your package locally. You can also do it with pip
 ## Misc.
 
 
