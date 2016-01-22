@@ -9,27 +9,27 @@
 * [Hitchhiker's Guide to Python](http://docs.python-guide.org/en/latest/) - A community created documentation to python
 * [The Little Book of Python Anti-Patterns](http://docs.quantifiedcode.com/python-code-patterns/)
 
-## Concepts
+## Language details
 
-### Decorators [info](http://www.programiz.com/python-programming/decorator)
+* Decorators [info](http://www.programiz.com/python-programming/decorator)
+  * A method to add functionality to existing code. 
 
-A method to add functionality to existing code. 
+* Property [info](http://www.programiz.com/python-programming/property)
+  * Can be used to define custom setters, getters, del, and docstring for any object. Usually a member of a class. 
 
-### Property [info](http://www.programiz.com/python-programming/property)
+* Namespaces and scope [info](http://www.programiz.com/python-programming/namespace)
+  * Namespaces are a collection of names. 
 
-Can be used to define custom setters, getters, del, and docstring for any object. Usually a member of a class. 
+* Class [info](http://www.programiz.com/python-programming/class)
+  * Class functions that begin with double underscore (__) are called special functions as they have special meaning
+  * `__init__()` - the constructor of the class. Usually used to initialize variables
+  * Attributes of an instance (members) can be created on the fly and not affect the other instances.
 
-### Namespaces and scope [info](http://www.programiz.com/python-programming/namespace)
+* Inheritance [info](http://www.programiz.com/python-programming/inheritance)
 
-Namespaces are a collection of names. 
-
-### Class [info](http://www.programiz.com/python-programming/class)
-
-* Class functions that begin with double underscore (__) are called special functions as they have special meaning
-* `__init__()` - the constructor of the class. Usually used to initialize variables
-* Attributes of an instance (members) can be created on the fly and not affect the other instances.
-
-### Inheritance [info](http://www.programiz.com/python-programming/inheritance)
+* Iterating
+  * Iterables and Yield [stackoverflow explanation](http://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do-in-python)
+  * [How to use Python's enumerate and zip to iterate over two lists and their indices.](http://www.saltycrane.com/blog/2008/04/how-to-use-pythons-enumerate-and-zip-to/)
 
 ### Packages [info](http://docs.python-guide.org/en/latest/writing/structure/#packages)
 
@@ -41,10 +41,7 @@ Namespaces are a collection of names.
 * `python setup.py develop` install your package locally. You can also do it with pip
 ## Misc.
 
-### Iterating
 
-* Iterables and Yield [stackoverflow explanation](http://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do-in-python)
-* [How to use Python's enumerate and zip to iterate over two lists and their indices.](http://www.saltycrane.com/blog/2008/04/how-to-use-pythons-enumerate-and-zip-to/)
 
 ## Discussions 
 
