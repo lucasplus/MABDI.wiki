@@ -6,7 +6,24 @@
 
 * [iPython Notebook and VTK](https://pyscience.wordpress.com/2014/09/03/ipython-notebook-vtk/) - how to show vtk renderings in an iPython Notebook
 
+* [vtk's wiki](http://www.vtk.org/Wiki/VTK/Tutorials)
+
 ## Pixel coordinate system
 * (column, row)
 * 0 based index
 * origin starting at bottom left
+
+## Coordinate systems
+
+* [Description from vtkCoordinate.h](https://github.com/Kitware/VTK/blob/master/Rendering/Core/vtkCoordinate.h#L26)
+  * DISPLAY -             x-y pixel values in window
+  * NORMALIZED DISPLAY -  x-y (0,1) normalized values
+  * VIEWPORT -            x-y pixel values in viewport
+  * NORMALIZED VIEWPORT - x-y (0,1) normalized value in viewport
+  * VIEW -                x-y-z (-1,1) values in camera coordinates. (z is depth)
+  * WORLD -               x-y-z global coordinate values
+  * USERDEFINED -         x-y-z in User defined space
+
+## VTK design
+
+* [Wiki write-up of vtk pipeline design](http://www.vtk.org/Wiki/VTK/Tutorials/New_Pipeline) - for filters and algorithms.
