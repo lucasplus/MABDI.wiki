@@ -32,3 +32,5 @@
 
 * [Wiki write-up of vtk pipeline design](http://www.vtk.org/Wiki/VTK/Tutorials/New_Pipeline) - for filters and algorithms.
 
+## Contributing to vtk ideas
+* vtkCoordinate would be the most ideal way to project the depth image. Right now I have to use vtkWorldPoint. It would be nice if it automatically got the z value from the renderer. 
