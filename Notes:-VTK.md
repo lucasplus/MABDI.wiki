@@ -34,3 +34,4 @@
 
 ## Contributing to vtk ideas
 * vtkCoordinate would be the most ideal way to project the depth image. Right now I have to use vtkWorldPoint. It would be nice if it automatically got the z value from the renderer. 
+* vtk colors support for python needs help. [Here](https://github.com/Kitware/VTK/blob/f227ff07411d707a9cca716cc3c20732283abc40/Interaction/Style/Testing/Python/TestStyleBaseSpike.py#L26) is a class that actually makes it better 
