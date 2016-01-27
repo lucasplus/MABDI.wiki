@@ -24,6 +24,11 @@
   * WORLD -               x-y-z global coordinate values
   * USERDEFINED -         x-y-z in User defined space
 
+* Pixel point to 3d point (project the depth image)
+  * vtkWorldPoint [example](http://www.vtk.org/Wiki/VTK/Examples/Cxx/Interaction/WorldPointPicker)
+  * [Where the magic happens in the source code](https://github.com/Kitware/VTK/blob/master/Rendering/Core/vtkWorldPointPicker.cxx#L30)
+
 ## VTK design
 
 * [Wiki write-up of vtk pipeline design](http://www.vtk.org/Wiki/VTK/Tutorials/New_Pipeline) - for filters and algorithms.
+
