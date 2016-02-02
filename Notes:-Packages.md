@@ -23,6 +23,8 @@ While these things are not actually packages, they manage packages so I am putti
 
 * Point cloud data and plotting
   * [Example plotting a point](http://www.vtk.org/Wiki/VTK/Examples/Python/GeometricObjects/Display/Point)
+  * [Create random point cloud](http://www.vtk.org/Wiki/VTK/Examples/Cxx/PolyData/PointSource)
+
 ## iPython / Jupyter
 
 * Way to embed video into notebook. [link](http://stackoverflow.com/questions/18019477/how-can-i-play-a-local-video-in-my-ipython-notebook)
