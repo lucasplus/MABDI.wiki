@@ -21,6 +21,8 @@ While these things are not actually packages, they manage packages so I am putti
 * Python example of ICP. [link](http://www.vtk.org/Wiki/VTK/Examples/Python/IterativeClosestPoints)
 * [vtkImageData to Numpy](http://stackoverflow.com/questions/12754971/how-to-convert-a-3d-vtkdataset-into-a-numpy-array)
 
+* Point cloud data and plotting
+  * [Example plotting a point](http://www.vtk.org/Wiki/VTK/Examples/Python/GeometricObjects/Display/Point)
 ## iPython / Jupyter
 
 * Way to embed video into notebook. [link](http://stackoverflow.com/questions/18019477/how-can-i-play-a-local-video-in-my-ipython-notebook)
