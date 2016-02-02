@@ -24,6 +24,7 @@ While these things are not actually packages, they manage packages so I am putti
 * Point cloud data and plotting
   * [Example plotting a point](http://www.vtk.org/Wiki/VTK/Examples/Python/GeometricObjects/Display/Point)
   * [Create random point cloud](http://www.vtk.org/Wiki/VTK/Examples/Cxx/PolyData/PointSource)
+  * [vtkPolyData doc](http://www.vtk.org/doc/nightly/html/classvtkPolyData.html#details) - object used to store vetice data amongst others.
 
 ## iPython / Jupyter
 
