@@ -33,7 +33,7 @@
 
 * Pipeline
   * [Wiki write-up of vtk pipeline design](http://www.vtk.org/Wiki/VTK/Tutorials/New_Pipeline) - for filters and algorithms.
-  * [Blog post (part 1 of 2)][https://blog.kitware.com/a-vtk-pipeline-primer-part-1/]
+  * [Blog post (part 1 of 2)](https://blog.kitware.com/a-vtk-pipeline-primer-part-1/)
 
 ## Code
 
