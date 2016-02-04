@@ -10,7 +10,7 @@ While these things are not actually packages, they manage packages so I am putti
 
 ## VTK
 
-See the page "VTK: Notes"
+See [Notes: VTK](https://github.com/lucasplus/MABDI/wiki/Notes:-VTK)
 
 ## iPython / Jupyter
 
