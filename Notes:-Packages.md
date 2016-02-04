@@ -10,21 +10,7 @@ While these things are not actually packages, they manage packages so I am putti
 
 ## VTK
 
-* [(Github) VTK/Wrapping/Python](https://github.com/Kitware/VTK/tree/master/Wrapping/Python) 
-  * [numpy_support](https://github.com/Kitware/VTK/blob/master/Wrapping/Python/vtk/util/numpy_support.py) in [VTK/Wrapping/Python/util](https://github.com/Kitware/VTK/tree/master/Wrapping/Python/vtk/util) also [unit tests](https://github.com/Kitware/VTK/blob/master/Common/Core/Testing/Python/TestNumpySupport.py)
-* Classes
-  * [vtkRenderer](http://www.vtk.org/doc/nightly/html/classvtkRenderer.html)
-  * [vtkRenderWindow](http://www.vtk.org/doc/nightly/html/classvtkRenderWindow.html)
-  * [vtkCamera](http://www.vtk.org/doc/nightly/html/classvtkCamera.html)
-
-* Python example of reconstructing a surface. [link](https://github.com/Kitware/VTK/blob/master/Examples/Modelling/Python/reconstructSurface.py)
-* Python example of ICP. [link](http://www.vtk.org/Wiki/VTK/Examples/Python/IterativeClosestPoints)
-* [vtkImageData to Numpy](http://stackoverflow.com/questions/12754971/how-to-convert-a-3d-vtkdataset-into-a-numpy-array)
-
-* Point cloud data and plotting
-  * [Example plotting a point](http://www.vtk.org/Wiki/VTK/Examples/Python/GeometricObjects/Display/Point)
-  * [Create random point cloud](http://www.vtk.org/Wiki/VTK/Examples/Cxx/PolyData/PointSource)
-  * [vtkPolyData doc](http://www.vtk.org/doc/nightly/html/classvtkPolyData.html#details) - object used to store vetice data amongst others.
+See the page "VTK: Notes"
 
 ## iPython / Jupyter
 
