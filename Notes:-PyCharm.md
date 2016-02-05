@@ -1,5 +1,7 @@
 ## Resources 
 
+* [Quick Overview Video](https://www.youtube.com/watch?v=IHui8nBJiW0&index=1&list=PLQ176FUIyIUY5Ii58pzoZhS_3qIBL80nz)
+
 * [Keyboard Shortcuts](http://blog.jetbrains.com/pycharm/2015/07/feature-spotlight-become-more-productive-with-pycharm/)
 
 * Navigation
