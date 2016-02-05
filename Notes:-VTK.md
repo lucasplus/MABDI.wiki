@@ -53,6 +53,8 @@
   * [Create random point cloud](http://www.vtk.org/Wiki/VTK/Examples/Cxx/PolyData/PointSource)
   * [vtkPolyData doc](http://www.vtk.org/doc/nightly/html/classvtkPolyData.html#details) - object used to store vetice data amongst others.
 
+* numpy_interface (module provided from vtk) [4 part blog post from kitware](https://blog.kitware.com/improved-vtk-numpy-integration-part-2/)
+  * dataset_adapter module which is part of numpy_interface - This module was designed to simplify accessing VTK datasets and arrays from Python and to provide a numpy-style interface.
 
 ## Ideas for contributing
 * vtkCoordinate would be the most ideal way to project the depth image. Right now I have to use vtkWorldPoint. It would be nice if it automatically got the z value from the renderer. 
