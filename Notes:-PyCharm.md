@@ -1,6 +1,6 @@
 ## Resources 
 
-* [Quick Overview Video](https://www.youtube.com/watch?v=IHui8nBJiW0&index=1&list=PLQ176FUIyIUY5Ii58pzoZhS_3qIBL80nz)
+* [Quick Overview Video](https://www.youtube.com/watch?v=IHui8nBJiW0&index=1&list=PLQ176FUIyIUY5Ii58pzoZhS_3qIBL80nz) ; [Quick Start Guide](https://www.jetbrains.com/pycharm/help/quick-start-guide.html) ; [PyCharm Tutorials](https://confluence.jetbrains.com/display/PYH/PyCharm+Tutorials)
 
 * [Keyboard Shortcuts](http://blog.jetbrains.com/pycharm/2015/07/feature-spotlight-become-more-productive-with-pycharm/)
 
