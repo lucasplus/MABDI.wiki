@@ -28,8 +28,14 @@
     * USERDEFINED -         x-y-z in User defined space
 
 * Pixel point to 3d point (project the depth image)
-  * vtkWorldPoint [example](http://www.vtk.org/Wiki/VTK/Examples/Cxx/Interaction/WorldPointPicker)
-  * [Where the magic happens in the source code](https://github.com/Kitware/VTK/blob/master/Rendering/Core/vtkWorldPointPicker.cxx#L30)
+  * For a single point  
+    * vtkWorldPoint [example](http://www.vtk.org/Wiki/VTK/Examples/Cxx/Interaction/WorldPointPicker)
+    * [Where the magic happens in the source code](https://github.com/Kitware/VTK/blob/master/Rendering/Core/vtkWorldPointPicker.cxx#L30)
+  * Doing it the hard way. Better for multiple points.
+    * [vtkRenderer's ViewToWorld()](https://github.com/Kitware/VTK/blob/master/Rendering/Core/vtkRenderer.cxx)
+    * [vtkViewport's DisplayToView()](https://github.com/Kitware/VTK/blob/master/Rendering/Core/vtkViewport.cxx)
+    * [vtkCamera's GetCompositeProjectionTransformMatrix()](https://github.com/Kitware/VTK/blob/master/Rendering/Core/vtkCamera.cxx)
+    * [vtkWorldPointPicker's Pick()](https://github.com/Kitware/VTK/blob/master/Rendering/Core/vtkWorldPointPicker.cxx)
 
 ## VTK design
 
