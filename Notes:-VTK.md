@@ -8,6 +8,8 @@
 
 * [vtk's wiki](http://www.vtk.org/Wiki/VTK/Tutorials)
 
+* https://www.opengl.org/wiki/Vertex_Transformation
+
 ## Concepts
 
 * Pixel coordinate system
