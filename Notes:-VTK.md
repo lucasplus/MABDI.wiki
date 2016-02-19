@@ -8,8 +8,6 @@
 
 * [vtk's wiki](http://www.vtk.org/Wiki/VTK/Tutorials)
 
-* https://www.opengl.org/wiki/Vertex_Transformation
-
 * [Pdf with pictures of different vtk type (unstructured grid, polydata, and more)](http://vis.computer.org/vis2004/DVD/tutorial/tut_5/notes_3.pdf)
 ## Concepts
 
