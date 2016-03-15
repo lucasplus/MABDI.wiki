@@ -9,6 +9,11 @@
 * [vtk's wiki](http://www.vtk.org/Wiki/VTK/Tutorials)
 
 * [Pdf with pictures of different vtk type (unstructured grid, polydata, and more)](http://vis.computer.org/vis2004/DVD/tutorial/tut_5/notes_3.pdf)
+
+## Version 6.3 vs 7.0
+
+Latest vtk build from from anaconda is 6.3. It 
+
 ## Concepts
 
 * Pixel coordinate system
