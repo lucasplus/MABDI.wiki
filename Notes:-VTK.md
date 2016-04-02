@@ -12,7 +12,8 @@
 
 ## Version 6.3 vs 7.0
 
-Latest vtk build from from anaconda is 6.3. It 
+Latest vtk build from from anaconda is 6.3. It doesn't include a [large commit](https://github.com/Kitware/VTK/commit/f020ebb6a32d1e24233ba520a118bc8a7dbc4db0) done to the python algorithm pipeline. From the commit message:
+> The way algorithms were updated (made to execute) with request meta-data (such as update extent) was very error prone and counter-intuitive. Added new methods to make updating with meta-data easier. I also deprecated a number of methods to set request meta-data. This will encourage developers to migrate to the new API which is less error-prone.
 
 ## Concepts
 
