@@ -69,11 +69,14 @@ Latest vtk build from from anaconda is 6.3. It doesn't include a [large commit](
 * numpy_interface (module provided from vtk) [5 part blog post from kitware](https://blog.kitware.com/improved-vtk-numpy-integration-part-2/)
   * dataset_adapter module which is part of numpy_interface - This module was designed to simplify accessing VTK datasets and arrays from Python and to provide a numpy-style interface.
 
-## Berk Geveci Blog Posts
+## Berk Geveci Blog Posts [link](http://berkgeveci.github.io/)
 
-* A VTK pipeline primer [1](http://berkgeveci.github.io/2014/09/18/pipeline/),[2](http://berkgeveci.github.io/2014/10/05/pipeline-2/),[3](http://berkgeveci.github.io/2014/10/26/pipeline-3/)
-
-
+* A VTK pipeline primer [1](http://berkgeveci.github.io/2014/09/18/pipeline/),[2](http://berkgeveci.github.io/2014/10/05/pipeline-2/),[3](http://berkgeveci.github.io/2014/10/26/pipeline-3/). Source code for examples [here](https://github.com/berkgeveci/berkgeveci.github.io/blob/jekyll/code/2014-09-16-pipeline/pipeline.py)
+  * Methods representing pipeline passes
+    * RequestInformation
+      * The pass where the sources (usually readers) tell downstream algorithms about what is available for them to request. One example is timesteps available. 
+    * RequestUpdateExtent - Starts downstream and continues upstream. Unlike the other two.
+    * RequestData 
 
 ## Ideas for contributing
 * vtkCoordinate would be the most ideal way to project the depth image. Right now I have to use vtkWorldPoint. It would be nice if it automatically got the z value from the renderer. 
