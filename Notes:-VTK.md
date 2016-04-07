@@ -71,12 +71,15 @@ Latest vtk build from from anaconda is 6.3. It doesn't include a [large commit](
 
 ## Berk Geveci Blog Posts [link](http://berkgeveci.github.io/)
 
+* vtkPythonAlgorithm is great [link](http://berkgeveci.github.io/2014/09/05/vtk-python-algorithm/)
 * A VTK pipeline primer [1](http://berkgeveci.github.io/2014/09/18/pipeline/),[2](http://berkgeveci.github.io/2014/10/05/pipeline-2/),[3](http://berkgeveci.github.io/2014/10/26/pipeline-3/). Source code for examples [here](https://github.com/berkgeveci/berkgeveci.github.io/blob/jekyll/code/2014-09-16-pipeline/pipeline.py)
   * Methods representing pipeline passes
     * RequestInformation
       * The pass where the sources (usually readers) tell downstream algorithms about what is available for them to request. One example is timesteps available. 
     * RequestUpdateExtent - Starts downstream and continues upstream. Unlike the other two.
     * RequestData 
+* Developing HDF5 readers using vtkPythonAlgorithm [link](http://berkgeveci.github.io/2014/09/13/h5py-reader/)
+  * Concrete example of reader (source) implemented with vtkPythonAlgorithm
 
 ## Ideas for contributing
 * vtkCoordinate would be the most ideal way to project the depth image. Right now I have to use vtkWorldPoint. It would be nice if it automatically got the z value from the renderer. 
