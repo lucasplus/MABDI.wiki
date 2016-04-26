@@ -73,6 +73,7 @@ Latest vtk build from from anaconda is 6.3. It doesn't include a [large commit](
   * [3d data types](http://www.vtk.org/Wiki/VTK/Tutorials/3DDataTypes) (structured and unstructured)
   * Structured data 
     * [Triangulate terrian map example](http://www.vtk.org/Wiki/VTK/Examples/Cxx/Filters/TriangulateTerrainMap)
+    * [Image to polydata filter](http://www.vtk.org/Wiki/VTK/Examples/Cxx/Images/ImageToPolyDataFilter)
 
 ## Berk Geveci Blog Posts [link](http://berkgeveci.github.io/)
 
