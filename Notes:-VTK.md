@@ -69,6 +69,11 @@ Latest vtk build from from anaconda is 6.3. It doesn't include a [large commit](
 * numpy_interface (module provided from vtk) [5 part blog post from kitware](https://blog.kitware.com/improved-vtk-numpy-integration-part-2/)
   * dataset_adapter module which is part of numpy_interface - This module was designed to simplify accessing VTK datasets and arrays from Python and to provide a numpy-style interface.
 
+* Surface reconstruction
+  * [3d data types](http://www.vtk.org/Wiki/VTK/Tutorials/3DDataTypes) (structured and unstructured)
+  * Structured data 
+    * [Triangulate terrian map example](http://www.vtk.org/Wiki/VTK/Examples/Cxx/Filters/TriangulateTerrainMap)
+
 ## Berk Geveci Blog Posts [link](http://berkgeveci.github.io/)
 
 * vtkPythonAlgorithm is great [link](http://berkgeveci.github.io/2014/09/05/vtk-python-algorithm/)
