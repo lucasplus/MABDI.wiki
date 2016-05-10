@@ -10,6 +10,8 @@
 
 * [Pdf with pictures of different vtk type (unstructured grid, polydata, and more)](http://vis.computer.org/vis2004/DVD/tutorial/tut_5/notes_3.pdf)
 
+* [Camera moving](https://semisortedblog.wordpress.com/2014/09/04/building-vtk-user-interfaces-part-3c-vtk-interaction/) Has lots of code
+
 ## Version 6.3 vs 7.0
 
 Latest vtk build from from anaconda is 6.3. It doesn't include a [large commit](https://github.com/Kitware/VTK/commit/f020ebb6a32d1e24233ba520a118bc8a7dbc4db0)  on Jan  4, 2016 done to the python algorithm pipeline. From the commit message:
