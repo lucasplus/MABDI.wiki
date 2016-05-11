@@ -1,7 +1,9 @@
-# Environment  
+## Get running  
+
+Needed
 * conda
   * vtk
+* [FFmpeg](https://www.ffmpeg.org/)
 
-# Development (my personal set-up)
-* PyCharm
-  * [solarized font](https://github.com/jkaving/intellij-colors-solarized#option-1-install-using-import-settings)
+Recommended 
+* pycharm
