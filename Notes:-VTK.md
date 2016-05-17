@@ -1,3 +1,9 @@
+## TODO
+
+* [Close vtk window](http://stackoverflow.com/questions/15639762/close-vtk-window-python)
+
+* [vtkDistancePolyDataFilter example](http://www.vtk.org/Wiki/VTK/Examples/Cxx/PolyData/DistancePolyDataFilter)
+
 ## Resources 
 
 * [Introduction to Python and VTK](http://www.cb.uu.se/~aht/Vis2014/lecture2.pdf) - presentation made for a class with a good summerization of main concepts. 
